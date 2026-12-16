@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.6.13
+
+- Bump the rust-dependencies group with 2 updates (#43)
+
 ## 0.6.12
 
 - Bump the rust-dependencies group with 2 updates (#41)
