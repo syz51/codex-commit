@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.6.14
+
+- Bump serde from 1.0.229 to 1.0.230 in the rust-dependencies group (#45)
+
 ## 0.6.13
 
 - Bump the rust-dependencies group with 2 updates (#43)
